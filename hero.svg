@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" width="800" height="350">
+  <rect width="800" height="350" fill="#111111"/>
+  <polygon points="0,0 800,0 800,120 0,240" fill="#b71c1c" opacity="0.85"/>
+  <polygon points="400,30 435,135 545,135 455,200 490,305 400,240 310,305 345,200 255,135 365,135" fill="#f2f2f2" stroke="#000000" stroke-width="6"/>
+  <circle cx="400" cy="180" r="42" fill="#b71c1c" stroke="#000000" stroke-width="4"/>
+  <path d="M385 195 L385 165 L393 165 L393 180 L398 180 L398 160 L406 160 L406 180 L411 180 L411 165 L418 165 L418 195 Z" fill="#f2f2f2"/>
+  <text x="400" y="335" font-family="Courier New, monospace" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle" letter-spacing="6">RAGE AGAINST THE MACHINE</text>
+</svg>

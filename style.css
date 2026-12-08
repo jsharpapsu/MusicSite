@@ -1,0 +1,189 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: #f2f2f2;
+    font-family: 'Courier New', Courier, monospace;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #b71c1c;
+    border-bottom: 4px solid #f2f2f2;
+    padding: 1.5rem 2rem;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 900;
+    color: #ffffff;
+    text-shadow: 3px 3px 0px #000000;
+}
+
+nav {
+    background-color: #1a1a1a;
+    border-bottom: 2px solid #b71c1c;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1rem;
+}
+
+nav a {
+    color: #f2f2f2;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    padding: 0.4rem 0.8rem;
+    border: 2px solid transparent;
+    transition: all 0.2s ease;
+}
+
+nav a:hover, nav a.active {
+    background-color: #b71c1c;
+    border: 2px solid #f2f2f2;
+    color: #ffffff;
+}
+
+main {
+    max-width: 960px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+.hero {
+    background-color: #161616;
+    border: 3px solid #f2f2f2;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.hero img {
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #b71c1c;
+    margin-bottom: 1.5rem;
+}
+
+.hero h2 {
+    color: #ef5350;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.card {
+    background-color: #1a1a1a;
+    border: 2px solid #444;
+    padding: 1.5rem;
+}
+
+.card h3 {
+    color: #ef5350;
+    border-bottom: 1px solid #b71c1c;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+.timeline-item {
+    border-left: 4px solid #b71c1c;
+    padding-left: 1.5rem;
+    margin-bottom: 2rem;
+    background-color: #161616;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    padding-right: 1rem;
+}
+
+.timeline-item h3 {
+    color: #ef5350;
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+}
+
+.song-list {
+    list-style: none;
+}
+
+.song-item {
+    background-color: #161616;
+    border: 2px solid #333;
+    margin-bottom: 1.5rem;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.song-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #b71c1c;
+    padding-bottom: 0.5rem;
+}
+
+.song-title {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #ef5350;
+}
+
+.song-meta {
+    font-size: 0.9rem;
+    color: #aaaaaa;
+    background-color: #262626;
+    padding: 0.2rem 0.6rem;
+    border: 1px solid #444;
+}
+
+.img-banner {
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+    border: 3px solid #b71c1c;
+    margin-bottom: 1.5rem;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #b71c1c;
+    color: #ffffff;
+    padding: 0.7rem 1.4rem;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    border: 2px solid #f2f2f2;
+    margin-top: 1rem;
+}
+
+.btn:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    border-top: 2px solid #333;
+    margin-top: 3rem;
+    color: #888;
+    font-size: 0.9rem;
+}

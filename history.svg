@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="800" height="280">
+  <rect width="800" height="280" fill="#181818"/>
+  <line x1="60" y1="140" x2="740" y2="140" stroke="#b71c1c" stroke-width="8"/>
+  <circle cx="130" cy="140" r="22" fill="#f2f2f2" stroke="#b71c1c" stroke-width="5"/>
+  <text x="130" y="100" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#ef5350" text-anchor="middle">1991</text>
+  <text x="130" y="190" font-family="Courier New, monospace" font-size="14" fill="#ffffff" text-anchor="middle">FORMATION</text>
+
+  <circle cx="310" cy="140" r="22" fill="#f2f2f2" stroke="#b71c1c" stroke-width="5"/>
+  <text x="310" y="100" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#ef5350" text-anchor="middle">1992</text>
+  <text x="310" y="190" font-family="Courier New, monospace" font-size="14" fill="#ffffff" text-anchor="middle">DEBUT ALBUM</text>
+
+  <circle cx="490" cy="140" r="22" fill="#f2f2f2" stroke="#b71c1c" stroke-width="5"/>
+  <text x="490" y="100" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#ef5350" text-anchor="middle">1996-99</text>
+  <text x="490" y="190" font-family="Courier New, monospace" font-size="14" fill="#ffffff" text-anchor="middle">EVIL EMPIRE / LA</text>
+
+  <circle cx="670" cy="140" r="22" fill="#f2f2f2" stroke="#b71c1c" stroke-width="5"/>
+  <text x="670" y="100" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#ef5350" text-anchor="middle">2023</text>
+  <text x="670" y="190" font-family="Courier New, monospace" font-size="14" fill="#ffffff" text-anchor="middle">HALL OF FAME</text>
+</svg>
